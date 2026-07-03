@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- <div class="main-content"></div> -->
+    <div class="header">
+        <h1>Text list</h1>
+        <a href="{% url 'writer_app:text-create' %}" class="brand-link">Create a new text</a>
+    </div>
+    {% if object_list %}
+        <ol class="list-group brand-list">
+            {% for text in object_list %}
+                <li>
+                    <a href="{% url 'writer_app:text-detail' text.pk %}" class="brand-link">
+                        {{ text }}
+                    </a>
+                </li>
+            {% endfor %}
+        </ol>
+    {% else %}
+    <p>No texts yet. <a href="{% url 'writer_app:text-create' %}" class="brand-link">Create a new text.</a></p>
+<!-- </div> -->
+{% endif %}
+{% endblock %}

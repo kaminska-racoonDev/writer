@@ -1,0 +1,78 @@
+:root {
+    --bg-color: #000000;
+    --text-color: #e7d7ca;
+    --text-color-dim: #5c5c5c;
+    --text-color-hover: #874784;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: "IBM Plex Serif",
+        serif;
+
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-family: "Manufacturing Consent", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    line-height: 1.2;
+    margin: 0;
+    padding: 0;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.writing-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.writing-form input[type="text"],
+.writing-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid var(--text-color);
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: transparent;
+    color: var(--text-color);
+}
+
+.writing-form textarea {
+    height: 800px;
+    resize: none;
+}
+
+a {
+    color: var(--text-color);
+    text-decoration: underline;
+}
+
+a:hover {
+    color: var(--text-color-hover);
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--text-color-dim);
+    width: 100%;
+}

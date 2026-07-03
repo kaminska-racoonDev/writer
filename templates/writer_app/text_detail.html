@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- <div class="main-content"> -->
+    <div class="header">
+        <h1>{{ text }}</h1>
+        <a href="{% url 'writer_app:texts-list' %}" class="brand-link">Back to Text List</a>
+    </div>
+    <p style="white-space: pre-wrap;">{{ text.text }}</p>
+<!-- </div> -->
+{% endblock %}
